@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Sarthak Gupta 👋
 
-<!--
-**srthkgupta007/srthkgupta007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+MBA Graduate | Business Analytics | Data Science & AI
 
-Here are some ideas to get you started:
+I'm interested in exploring the intersection of Business Analytics, Artificial Intelligence, and Machine Learning.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🎓 Education
+- MBA – Business Analytics and Data Science & AI
+- Chandigarh University
+
+### 💡 Areas of Interest
+- Artificial Intelligence & Generative AI
+- Machine Learning
+- Business Analytics
+- Data Analysis
+- Large Language Models (LLMs)
+
+### 🌱 Currently Learning
+- Python
+- AI and LLM fundamentals
+- Data Analytics
+
+### 📌 Academic Project
+AI-Based Online Shopping Recommendation and Price Prediction System
+
+An academic project involving analysis of secondary e-commerce data from a Kaggle Flipkart dataset.
+
+### 🤝 Connect with Me
+- LinkedIn: https://www.linkedin.com/in/sarthak-gupta-0075231b7/
